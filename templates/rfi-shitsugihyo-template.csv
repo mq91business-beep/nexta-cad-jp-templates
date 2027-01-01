@@ -1,4 +1,4 @@
-No.,発行日 / Date,対象図面番号 / Sheet No.,通り芯・位置 / Grid & Location,分類 / Category,質疑内容（日本語・詳細）/ Discrepancy or Question,作図側の確認・提案案 / Reference / Option,雲マーク番号 / Cloud ID,優先度 / Priority,貴社ご回答 / Client Answer,回答日 / Answer Date,反映確認 / QC Check
+﻿No.,発行日 / Date,対象図面番号 / Sheet No.,通り芯・位置 / Grid & Location,分類 / Category,質疑内容（日本語・詳細）/ Discrepancy or Question,作図側の確認・提案案 / Reference / Option,雲マーク番号 / Cloud ID,優先度 / Priority,貴社ご回答 / Client Answer,回答日 / Answer Date,反映確認 / QC Check
 1,2027-01-01,A-101 / S-201,X2-Y3 通り 2階梁,意匠・構造不整合 / Arch-Struct,意匠断面図の梁下高さ（CH+2600）と構造伏図の梁せい（G1: 650）が干渉しています。どちらの寸法を優先すべきでしょうか？,確認できるまで雲マーク（C-01）を付与して保留,C-01,高 / High,,,
 2,2027-01-01,A-105,X4 通り 建具開口,赤入れ判読 / Redline,手書き赤入れの開口幅が「W=1800」か「W=1850」か判読しづらい状態です。正寸法をご教示ください。,建具表（SD-03）では W=1800 表記,C-02,中 / Medium,,,
 3,2027-01-01,S-102,階段室・EVピット,レベル確認 / Level,ピット底のSL表記が平面図（-1500）と断面図（-1450）で異なります。正値をご指示ください。,構造詳細図を正とするか確認希望,C-03,高 / High,,,
