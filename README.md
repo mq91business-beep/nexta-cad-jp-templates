@@ -31,12 +31,14 @@ Open-source **Japanese construction drafting checklists**, **RFI sheet (`質疑�
 
 ---
 
-## Free Interactive Browser Tools
+## Free Interactive Browser Tools & Open Engineering Hubs
 
-- **CAD Scale, JIS A0–A4 & DIMSCALE Calculator:** https://nextaegn.com/resources | https://nextaegn.com/jp/resources | https://nextaegn.com/vn/resources
+- **5-in-1 Free Engineering Calculators (CAD Scale A0–A4 · JIS H-Beam & Steel Plate Weight · Rebar D10–D32 · JIS ↔ TCVN Steel/Concrete Table · Tsubo/Shaku Converter):** https://nextaegn.com/resources | https://nextaegn.com/jp/resources | https://nextaegn.com/vn/resources
+- **Embeddable Structural Steel & JIS↔TCVN Widget (`<iframe>`):** https://nextaegn.com/embed/tools
 - **CAD Brief & RFI Checklist Builder:** https://nextaegn.com/checklist | https://nextaegn.com/jp/checklist | https://nextaegn.com/vn/checklist
-- **87-Term Construction CAD Glossary (JP/VN/EN):** https://nextaegn.com/glossary | https://nextaegn.com/jp/glossary | https://nextaegn.com/vn/glossary
-- **Nghe An Engineering HQ & Careers:** https://nextaegn.com/vn/khu-vuc/nghe-an | https://nextaegn.com/vn/tuyen-dung
+- **87-Term Construction CAD Glossary + 174 Standalone Bilingual Pages (`/vn/glossary/<id>` · `/jp/glossary/<id>`):** https://nextaegn.com/glossary | https://nextaegn.com/jp/glossary | https://nextaegn.com/vn/glossary
+- **Nghe An Engineering HQ, VSIP/WHA Hub & Careers:** https://nextaegn.com/vn/khu-vuc/nghe-an | https://nextaegn.com/vn/khu-vuc/vsip-nghe-an-wha | https://nextaegn.com/vn/tuyen-dung
+- **Technical Blog RSS Feeds:** https://nextaegn.com/feed.xml | https://nextaegn.com/vn/feed.xml | https://nextaegn.com/jp/feed.xml
 
 ---
 
