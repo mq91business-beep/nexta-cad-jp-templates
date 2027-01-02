@@ -16,9 +16,13 @@ Open-source **Japanese construction drafting checklists**, **RFI sheet (`質疑�
 
 | File | Description (EN / JP / VN) | Online Companion Guide |
 |---|---|---|
-| [`cad-frames/NEXTA_JIS_A1_Frame_841x594.dxf`](cad-frames/NEXTA_JIS_A1_Frame_841x594.dxf) | **JIS A1 (841×594mm)** clean R12 DXF drawing frame & title block (25mm binding margin, 4 layers — opens in AutoCAD & Jw_cad) | [Free CAD Templates Hub](https://nextaegn.com/jp/templates?utm_source=github&utm_medium=readme) |
+| [`cad-frames/NEXTA_JIS_A1_Frame_841x594.dxf`](cad-frames/NEXTA_JIS_A1_Frame_841x594.dxf) | **JIS A1 (841×594mm)** clean R12 DXF drawing frame & title block (25mm binding margin, 4 layers — opens in AutoCAD & Jw_cad) | [Free CAD Templates Hub (JP)](https://nextaegn.com/jp/templates?utm_source=github&utm_medium=readme) |
+| [`cad-frames/NEXTA_JIS_A2_Frame_594x420.dxf`](cad-frames/NEXTA_JIS_A2_Frame_594x420.dxf) | **JIS A2 (594×420mm)** clean R12 DXF drawing frame & title block (20mm binding margin, 4 layers — no `.EXE` archive needed) | [Free CAD Scale Calculator](https://nextaegn.com/jp/resources?utm_source=github&utm_medium=readme) |
 | [`cad-frames/NEXTA_JIS_A3_Frame_420x297.dxf`](cad-frames/NEXTA_JIS_A3_Frame_420x297.dxf) | **JIS A3 (420×297mm)** clean R12 DXF drawing frame & title block (20mm binding margin, 4 layers — opens in AutoCAD & Jw_cad) | [Tải mẫu CAD miễn phí (VN)](https://nextaegn.com/vn/templates?utm_source=github&utm_medium=readme) |
+| [`cad-frames/NEXTA_JIS_A4_Frame_297x210.dxf`](cad-frames/NEXTA_JIS_A4_Frame_297x210.dxf) | **JIS A4 Landscape (297×210mm)** clean R12 DXF detail & RFI sketch frame completing the full JIS A1–A4 suite | [Free CAD Resources (EN)](https://nextaegn.com/resources?utm_source=github&utm_medium=readme) |
 | [`templates/rfi-shitsugihyo-template.csv`](templates/rfi-shitsugihyo-template.csv) | Excel-ready UTF-8 BOM **Japanese RFI Sheet (`質疑表`)** template for logging drawing discrepancies & ambiguous redlines without guessing | [Free Brief & Checklist Builder](https://nextaegn.com/jp/checklist?utm_source=github&utm_medium=readme) |
+| [`templates/NEXTA_BIM_BEP_LOD_Decree258_Template.csv`](templates/NEXTA_BIM_BEP_LOD_Decree258_Template.csv) | **Vietnam BIM Mandate (Decision 258/QĐ-TTg)** 18-point BEP, ISO 19650 CDE naming, LOD 200–400 & IFC submittal matrix (Excel UTF-8 BOM) | [BIM QĐ 258 Guide (VN)](https://nextaegn.com/vn/blog/vietnam-bim-decree-258-lod-revit-ifc-guide?utm_source=github&utm_medium=readme) |
+| [`templates/NEXTA_Sekouzu_Akaire_QA_Checklist_JP_VN.csv`](templates/NEXTA_Sekouzu_Akaire_QA_Checklist_JP_VN.csv) | **22-Point Bilingual Shop Drawing & Redline (`施工図・赤入れ`) 2-Layer QA Checklist** with Drafter & QC Checker sign-off columns (Excel UTF-8 BOM) | [VSIP & Factory CAD/BIM Guide](https://nextaegn.com/vn/blog/vsip-nghe-an-industrial-factory-shop-drawing-steel-bim-guide?utm_source=github&utm_medium=readme) |
 | [`templates/rfi-shitsugihyo-template.md`](templates/rfi-shitsugihyo-template.md) | Markdown version of the structured RFI table for Git/Notion/Slack/email workflows | [Trilingual CAD Glossary](https://nextaegn.com/vn/glossary?utm_source=github&utm_medium=readme) |
 | [`checklists/akaire-redline-qc-checklist.md`](checklists/akaire-redline-qc-checklist.md) | **Japanese Redline (`赤入れ修正`)** 1-to-1 verification checklist to prevent missed handwritten revisions | [赤入れ修正の外注](https://nextaegn.com/jp/services/akaire-shusei?utm_source=github&utm_medium=readme) · [VN Guide](https://nextaegn.com/vn/services/xu-ly-chi-dan-do?utm_source=github&utm_medium=readme) |
 | [`checklists/kutaizu-rc-structural-checklist.md`](checklists/kutaizu-rc-structural-checklist.md) | **RC Structural Shell (`躯体図`)** architectural-vs-structural coordination checklist (FL/SL, beam depth, openings, sleeves) | [躯体図・RC躯体図の外注](https://nextaegn.com/jp/services/kutaizu?utm_source=github&utm_medium=readme) · [VN Guide](https://nextaegn.com/vn/services/ket-cau-phan-tho-rc?utm_source=github&utm_medium=readme) |
@@ -27,13 +31,12 @@ Open-source **Japanese construction drafting checklists**, **RFI sheet (`質疑�
 
 ---
 
-## Free Interactive Browser Tool
+## Free Interactive Browser Tools
 
-Prefer building a clean CAD/BIM outsourcing brief and readiness checklist directly in your browser (with 1-click Copy & Print to PDF)?
-
-- **日本語:** https://nextaegn.com/jp/checklist
-- **Tiếng Việt:** https://nextaegn.com/vn/checklist
-- **English:** https://nextaegn.com/checklist
+- **CAD Scale, JIS A0–A4 & DIMSCALE Calculator:** https://nextaegn.com/resources | https://nextaegn.com/jp/resources | https://nextaegn.com/vn/resources
+- **CAD Brief & RFI Checklist Builder:** https://nextaegn.com/checklist | https://nextaegn.com/jp/checklist | https://nextaegn.com/vn/checklist
+- **87-Term Construction CAD Glossary (JP/VN/EN):** https://nextaegn.com/glossary | https://nextaegn.com/jp/glossary | https://nextaegn.com/vn/glossary
+- **Nghe An Engineering HQ & Careers:** https://nextaegn.com/vn/khu-vuc/nghe-an | https://nextaegn.com/vn/tuyen-dung
 
 ---
 
